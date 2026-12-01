@@ -1,0 +1,1713 @@
+{
+ "slug": "rankings-barrios",
+ "title_es": "Rankings de barrios",
+ "title_en": "Neighborhood rankings in Colombian cities: rent, purchase price, gross yield and stratum",
+ "desc_es": "Barrios ordenados por calidad de vida, precio de arriendo y de compra, rentabilidad y estrato, ciudad por ciudad. Cobertura: ciudad, barrio. Fuente: Avisos recopilados por Aptología.",
+ "url": "https://www.aptologia.com/rankings-barrios",
+ "links": [
+  "https://www.aptologia.com/rankings-barrios",
+  "https://www.aptologia.com/datos",
+  "https://www.aptologia.com/datos/metodologia"
+ ],
+ "variables": [
+  "puesto",
+  "ciudad",
+  "barrio",
+  "valor",
+  "arriendo_mediano",
+  "arriendo_m2",
+  "venta_m2",
+  "rentabilidad_bruta_pct",
+  "estrato",
+  "avisos_arriendo",
+  "avisos_venta",
+  "puntaje"
+ ],
+ "temporal": "2026-11-13",
+ "spatial": "Colombia",
+ "citation": "Aptología (2026). Rankings de barrios [dataset]. Aptología, Bogotá, Colombia. https://www.aptologia.com/rankings-barrios. Licencia CC BY 4.0.",
+ "files": [
+  {
+   "name": "bogota__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bogota/mejores-barrios-para-vivir/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bogota__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bogota/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bogota__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bogota/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bogota__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bogota/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 24,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bogota__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bogota/mejores-barrios-para-invertir/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bogota__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bogota/apartaestudios-mas-baratos/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bogota__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bogota/barrios-para-familias/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bogota__barrios-pet-friendly.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bogota/barrios-pet-friendly/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bogota__barrios-estrato-1-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bogota/barrios-estrato-1-mas-baratos/datos.csv",
+   "rows": 5,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bogota__barrios-estrato-2-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bogota/barrios-estrato-2-mas-baratos/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bogota__barrios-estrato-3-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bogota/barrios-estrato-3-mas-baratos/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bogota__barrios-estrato-4-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bogota/barrios-estrato-4-mas-baratos/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bogota__barrios-estrato-5-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bogota/barrios-estrato-5-mas-baratos/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bogota__barrios-estrato-6-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bogota/barrios-estrato-6-mas-baratos/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "medellin__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/medellin/mejores-barrios-para-vivir/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "medellin__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/medellin/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "medellin__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/medellin/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "medellin__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/medellin/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "medellin__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/medellin/mejores-barrios-para-invertir/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "medellin__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/medellin/apartaestudios-mas-baratos/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "medellin__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/medellin/barrios-para-familias/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "medellin__barrios-pet-friendly.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/medellin/barrios-pet-friendly/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "medellin__barrios-estrato-2-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/medellin/barrios-estrato-2-mas-baratos/datos.csv",
+   "rows": 17,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "medellin__barrios-estrato-3-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/medellin/barrios-estrato-3-mas-baratos/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "medellin__barrios-estrato-4-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/medellin/barrios-estrato-4-mas-baratos/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "medellin__barrios-estrato-5-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/medellin/barrios-estrato-5-mas-baratos/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "medellin__barrios-estrato-6-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/medellin/barrios-estrato-6-mas-baratos/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cali__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cali/mejores-barrios-para-vivir/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cali__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cali/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cali__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cali/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cali__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cali/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cali__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cali/mejores-barrios-para-invertir/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cali__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cali/apartaestudios-mas-baratos/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cali__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cali/barrios-para-familias/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cali__barrios-pet-friendly.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cali/barrios-pet-friendly/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cali__barrios-estrato-2-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cali/barrios-estrato-2-mas-baratos/datos.csv",
+   "rows": 8,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cali__barrios-estrato-3-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cali/barrios-estrato-3-mas-baratos/datos.csv",
+   "rows": 24,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cali__barrios-estrato-4-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cali/barrios-estrato-4-mas-baratos/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cali__barrios-estrato-5-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cali/barrios-estrato-5-mas-baratos/datos.csv",
+   "rows": 18,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cali__barrios-estrato-6-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cali/barrios-estrato-6-mas-baratos/datos.csv",
+   "rows": 13,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "envigado__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/envigado/mejores-barrios-para-vivir/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "envigado__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/envigado/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "envigado__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/envigado/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "envigado__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/envigado/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "envigado__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/envigado/mejores-barrios-para-invertir/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "envigado__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/envigado/apartaestudios-mas-baratos/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "envigado__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/envigado/barrios-para-familias/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "envigado__barrios-pet-friendly.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/envigado/barrios-pet-friendly/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "envigado__barrios-estrato-3-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/envigado/barrios-estrato-3-mas-baratos/datos.csv",
+   "rows": 20,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "envigado__barrios-estrato-4-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/envigado/barrios-estrato-4-mas-baratos/datos.csv",
+   "rows": 17,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "envigado__barrios-estrato-5-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/envigado/barrios-estrato-5-mas-baratos/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "envigado__barrios-estrato-6-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/envigado/barrios-estrato-6-mas-baratos/datos.csv",
+   "rows": 5,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "barranquilla__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/barranquilla/mejores-barrios-para-vivir/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "barranquilla__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/barranquilla/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "barranquilla__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/barranquilla/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "barranquilla__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/barranquilla/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "barranquilla__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/barranquilla/mejores-barrios-para-invertir/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "barranquilla__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/barranquilla/apartaestudios-mas-baratos/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "barranquilla__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/barranquilla/barrios-para-familias/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "barranquilla__barrios-pet-friendly.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/barranquilla/barrios-pet-friendly/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "barranquilla__barrios-estrato-3-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/barranquilla/barrios-estrato-3-mas-baratos/datos.csv",
+   "rows": 17,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "barranquilla__barrios-estrato-4-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/barranquilla/barrios-estrato-4-mas-baratos/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "barranquilla__barrios-estrato-5-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/barranquilla/barrios-estrato-5-mas-baratos/datos.csv",
+   "rows": 14,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "barranquilla__barrios-estrato-6-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/barranquilla/barrios-estrato-6-mas-baratos/datos.csv",
+   "rows": 14,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cartagena-de-indias__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cartagena-de-indias/mejores-barrios-para-vivir/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cartagena-de-indias__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cartagena-de-indias/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cartagena-de-indias__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cartagena-de-indias/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cartagena-de-indias__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cartagena-de-indias/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cartagena-de-indias__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cartagena-de-indias/mejores-barrios-para-invertir/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cartagena-de-indias__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cartagena-de-indias/apartaestudios-mas-baratos/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cartagena-de-indias__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cartagena-de-indias/barrios-para-familias/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cartagena-de-indias__barrios-pet-friendly.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cartagena-de-indias/barrios-pet-friendly/datos.csv",
+   "rows": 22,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cartagena-de-indias__barrios-estrato-3-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cartagena-de-indias/barrios-estrato-3-mas-baratos/datos.csv",
+   "rows": 6,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cartagena-de-indias__barrios-estrato-4-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cartagena-de-indias/barrios-estrato-4-mas-baratos/datos.csv",
+   "rows": 7,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cartagena-de-indias__barrios-estrato-5-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cartagena-de-indias/barrios-estrato-5-mas-baratos/datos.csv",
+   "rows": 8,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cartagena-de-indias__barrios-estrato-6-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cartagena-de-indias/barrios-estrato-6-mas-baratos/datos.csv",
+   "rows": 8,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "sabaneta__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/sabaneta/mejores-barrios-para-vivir/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "sabaneta__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/sabaneta/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "sabaneta__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/sabaneta/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "sabaneta__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/sabaneta/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "sabaneta__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/sabaneta/mejores-barrios-para-invertir/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "sabaneta__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/sabaneta/apartaestudios-mas-baratos/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "sabaneta__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/sabaneta/barrios-para-familias/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "sabaneta__barrios-pet-friendly.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/sabaneta/barrios-pet-friendly/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "sabaneta__barrios-estrato-2-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/sabaneta/barrios-estrato-2-mas-baratos/datos.csv",
+   "rows": 8,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "sabaneta__barrios-estrato-3-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/sabaneta/barrios-estrato-3-mas-baratos/datos.csv",
+   "rows": 14,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "sabaneta__barrios-estrato-4-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/sabaneta/barrios-estrato-4-mas-baratos/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "manizales__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/manizales/mejores-barrios-para-vivir/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "manizales__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/manizales/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "manizales__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/manizales/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "manizales__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/manizales/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "manizales__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/manizales/mejores-barrios-para-invertir/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "manizales__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/manizales/apartaestudios-mas-baratos/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "manizales__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/manizales/barrios-para-familias/datos.csv",
+   "rows": 20,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "manizales__barrios-pet-friendly.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/manizales/barrios-pet-friendly/datos.csv",
+   "rows": 15,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "manizales__barrios-estrato-3-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/manizales/barrios-estrato-3-mas-baratos/datos.csv",
+   "rows": 5,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "manizales__barrios-estrato-4-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/manizales/barrios-estrato-4-mas-baratos/datos.csv",
+   "rows": 11,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "manizales__barrios-estrato-6-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/manizales/barrios-estrato-6-mas-baratos/datos.csv",
+   "rows": 7,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "pereira__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/pereira/mejores-barrios-para-vivir/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "pereira__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/pereira/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "pereira__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/pereira/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "pereira__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/pereira/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "pereira__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/pereira/mejores-barrios-para-invertir/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "pereira__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/pereira/apartaestudios-mas-baratos/datos.csv",
+   "rows": 24,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "pereira__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/pereira/barrios-para-familias/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "pereira__barrios-pet-friendly.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/pereira/barrios-pet-friendly/datos.csv",
+   "rows": 14,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "pereira__barrios-estrato-3-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/pereira/barrios-estrato-3-mas-baratos/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "pereira__barrios-estrato-4-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/pereira/barrios-estrato-4-mas-baratos/datos.csv",
+   "rows": 6,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "pereira__barrios-estrato-5-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/pereira/barrios-estrato-5-mas-baratos/datos.csv",
+   "rows": 7,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "pereira__barrios-estrato-6-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/pereira/barrios-estrato-6-mas-baratos/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bello__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bello/mejores-barrios-para-vivir/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bello__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bello/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bello__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bello/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bello__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bello/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bello__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bello/mejores-barrios-para-invertir/datos.csv",
+   "rows": 21,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bello__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bello/apartaestudios-mas-baratos/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bello__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bello/barrios-para-familias/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bello__barrios-pet-friendly.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bello/barrios-pet-friendly/datos.csv",
+   "rows": 22,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bello__barrios-estrato-2-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bello/barrios-estrato-2-mas-baratos/datos.csv",
+   "rows": 7,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bello__barrios-estrato-3-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bello/barrios-estrato-3-mas-baratos/datos.csv",
+   "rows": 17,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bello__barrios-estrato-4-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bello/barrios-estrato-4-mas-baratos/datos.csv",
+   "rows": 11,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "rionegro__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/rionegro/mejores-barrios-para-vivir/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "rionegro__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/rionegro/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "rionegro__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/rionegro/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 24,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "rionegro__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/rionegro/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 24,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "rionegro__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/rionegro/mejores-barrios-para-invertir/datos.csv",
+   "rows": 22,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "rionegro__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/rionegro/apartaestudios-mas-baratos/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "rionegro__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/rionegro/barrios-para-familias/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "rionegro__barrios-pet-friendly.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/rionegro/barrios-pet-friendly/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "rionegro__barrios-estrato-2-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/rionegro/barrios-estrato-2-mas-baratos/datos.csv",
+   "rows": 8,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "rionegro__barrios-estrato-3-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/rionegro/barrios-estrato-3-mas-baratos/datos.csv",
+   "rows": 12,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "rionegro__barrios-estrato-4-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/rionegro/barrios-estrato-4-mas-baratos/datos.csv",
+   "rows": 11,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "rionegro__barrios-estrato-5-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/rionegro/barrios-estrato-5-mas-baratos/datos.csv",
+   "rows": 13,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bucaramanga__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bucaramanga/mejores-barrios-para-vivir/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bucaramanga__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bucaramanga/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bucaramanga__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bucaramanga/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bucaramanga__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bucaramanga/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bucaramanga__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bucaramanga/mejores-barrios-para-invertir/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bucaramanga__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bucaramanga/apartaestudios-mas-baratos/datos.csv",
+   "rows": 22,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bucaramanga__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bucaramanga/barrios-para-familias/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bucaramanga__barrios-pet-friendly.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bucaramanga/barrios-pet-friendly/datos.csv",
+   "rows": 5,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bucaramanga__barrios-estrato-3-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bucaramanga/barrios-estrato-3-mas-baratos/datos.csv",
+   "rows": 5,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "bucaramanga__barrios-estrato-4-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/bucaramanga/barrios-estrato-4-mas-baratos/datos.csv",
+   "rows": 14,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "santa-marta__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/santa-marta/mejores-barrios-para-vivir/datos.csv",
+   "rows": 22,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "santa-marta__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/santa-marta/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 22,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "santa-marta__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/santa-marta/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "santa-marta__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/santa-marta/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "santa-marta__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/santa-marta/mejores-barrios-para-invertir/datos.csv",
+   "rows": 20,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "santa-marta__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/santa-marta/apartaestudios-mas-baratos/datos.csv",
+   "rows": 21,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "santa-marta__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/santa-marta/barrios-para-familias/datos.csv",
+   "rows": 18,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "santa-marta__barrios-pet-friendly.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/santa-marta/barrios-pet-friendly/datos.csv",
+   "rows": 16,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "santa-marta__barrios-estrato-3-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/santa-marta/barrios-estrato-3-mas-baratos/datos.csv",
+   "rows": 6,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "santa-marta__barrios-estrato-6-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/santa-marta/barrios-estrato-6-mas-baratos/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "armenia__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/armenia/mejores-barrios-para-vivir/datos.csv",
+   "rows": 16,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "armenia__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/armenia/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 16,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "armenia__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/armenia/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "armenia__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/armenia/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "armenia__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/armenia/mejores-barrios-para-invertir/datos.csv",
+   "rows": 15,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "armenia__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/armenia/apartaestudios-mas-baratos/datos.csv",
+   "rows": 16,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "armenia__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/armenia/barrios-para-familias/datos.csv",
+   "rows": 16,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "armenia__barrios-pet-friendly.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/armenia/barrios-pet-friendly/datos.csv",
+   "rows": 12,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "armenia__barrios-estrato-5-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/armenia/barrios-estrato-5-mas-baratos/datos.csv",
+   "rows": 6,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "itagui__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/itagui/mejores-barrios-para-vivir/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "itagui__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/itagui/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "itagui__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/itagui/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 23,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "itagui__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/itagui/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 23,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "itagui__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/itagui/mejores-barrios-para-invertir/datos.csv",
+   "rows": 17,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "itagui__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/itagui/apartaestudios-mas-baratos/datos.csv",
+   "rows": 20,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "itagui__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/itagui/barrios-para-familias/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "itagui__barrios-pet-friendly.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/itagui/barrios-pet-friendly/datos.csv",
+   "rows": 23,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "itagui__barrios-estrato-2-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/itagui/barrios-estrato-2-mas-baratos/datos.csv",
+   "rows": 5,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "itagui__barrios-estrato-3-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/itagui/barrios-estrato-3-mas-baratos/datos.csv",
+   "rows": 15,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "itagui__barrios-estrato-4-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/itagui/barrios-estrato-4-mas-baratos/datos.csv",
+   "rows": 8,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "chia__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/chia/mejores-barrios-para-vivir/datos.csv",
+   "rows": 18,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "chia__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/chia/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 18,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "chia__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/chia/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "chia__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/chia/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "chia__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/chia/mejores-barrios-para-invertir/datos.csv",
+   "rows": 18,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "chia__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/chia/apartaestudios-mas-baratos/datos.csv",
+   "rows": 18,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "chia__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/chia/barrios-para-familias/datos.csv",
+   "rows": 16,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "chia__barrios-pet-friendly.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/chia/barrios-pet-friendly/datos.csv",
+   "rows": 13,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "chia__barrios-estrato-3-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/chia/barrios-estrato-3-mas-baratos/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "ibague__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/ibague/mejores-barrios-para-vivir/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "ibague__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/ibague/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "ibague__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/ibague/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "ibague__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/ibague/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 25,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "ibague__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/ibague/mejores-barrios-para-invertir/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "ibague__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/ibague/apartaestudios-mas-baratos/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "ibague__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/ibague/barrios-para-familias/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cucuta__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cucuta/mejores-barrios-para-vivir/datos.csv",
+   "rows": 18,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cucuta__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cucuta/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 18,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cucuta__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cucuta/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 15,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cucuta__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cucuta/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 15,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cucuta__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cucuta/mejores-barrios-para-invertir/datos.csv",
+   "rows": 13,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cucuta__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cucuta/apartaestudios-mas-baratos/datos.csv",
+   "rows": 16,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cucuta__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cucuta/barrios-para-familias/datos.csv",
+   "rows": 18,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cucuta__barrios-estrato-3-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cucuta/barrios-estrato-3-mas-baratos/datos.csv",
+   "rows": 8,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cucuta__barrios-estrato-4-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cucuta/barrios-estrato-4-mas-baratos/datos.csv",
+   "rows": 5,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "dosquebradas__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/dosquebradas/mejores-barrios-para-vivir/datos.csv",
+   "rows": 6,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "dosquebradas__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/dosquebradas/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 6,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "dosquebradas__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/dosquebradas/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 18,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "dosquebradas__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/dosquebradas/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 18,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "dosquebradas__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/dosquebradas/mejores-barrios-para-invertir/datos.csv",
+   "rows": 6,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "dosquebradas__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/dosquebradas/apartaestudios-mas-baratos/datos.csv",
+   "rows": 6,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "dosquebradas__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/dosquebradas/barrios-para-familias/datos.csv",
+   "rows": 6,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "la-estrella__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/la-estrella/mejores-barrios-para-vivir/datos.csv",
+   "rows": 17,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "la-estrella__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/la-estrella/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 17,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "la-estrella__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/la-estrella/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "la-estrella__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/la-estrella/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "la-estrella__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/la-estrella/mejores-barrios-para-invertir/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "la-estrella__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/la-estrella/apartaestudios-mas-baratos/datos.csv",
+   "rows": 17,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "la-estrella__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/la-estrella/barrios-para-familias/datos.csv",
+   "rows": 17,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "la-estrella__barrios-pet-friendly.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/la-estrella/barrios-pet-friendly/datos.csv",
+   "rows": 10,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "la-estrella__barrios-estrato-3-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/la-estrella/barrios-estrato-3-mas-baratos/datos.csv",
+   "rows": 7,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "la-estrella__barrios-estrato-4-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/la-estrella/barrios-estrato-4-mas-baratos/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cajica__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cajica/mejores-barrios-para-vivir/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cajica__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cajica/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cajica__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cajica/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 15,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cajica__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cajica/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 15,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cajica__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cajica/mejores-barrios-para-invertir/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cajica__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cajica/apartaestudios-mas-baratos/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cajica__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cajica/barrios-para-familias/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cajica__barrios-pet-friendly.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cajica/barrios-pet-friendly/datos.csv",
+   "rows": 7,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "cajica__barrios-estrato-3-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/cajica/barrios-estrato-3-mas-baratos/datos.csv",
+   "rows": 6,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "jamundi__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/jamundi/mejores-barrios-para-vivir/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "jamundi__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/jamundi/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "jamundi__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/jamundi/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 13,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "jamundi__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/jamundi/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 13,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "jamundi__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/jamundi/mejores-barrios-para-invertir/datos.csv",
+   "rows": 7,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "jamundi__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/jamundi/apartaestudios-mas-baratos/datos.csv",
+   "rows": 8,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "jamundi__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/jamundi/barrios-para-familias/datos.csv",
+   "rows": 8,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "jamundi__barrios-estrato-3-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/jamundi/barrios-estrato-3-mas-baratos/datos.csv",
+   "rows": 5,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "floridablanca__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/floridablanca/mejores-barrios-para-vivir/datos.csv",
+   "rows": 10,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "floridablanca__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/floridablanca/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 10,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "floridablanca__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/floridablanca/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 13,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "floridablanca__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/floridablanca/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 13,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "floridablanca__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/floridablanca/mejores-barrios-para-invertir/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "floridablanca__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/floridablanca/apartaestudios-mas-baratos/datos.csv",
+   "rows": 10,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "floridablanca__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/floridablanca/barrios-para-familias/datos.csv",
+   "rows": 10,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "floridablanca__barrios-estrato-3-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/floridablanca/barrios-estrato-3-mas-baratos/datos.csv",
+   "rows": 5,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "zipaquira__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/zipaquira/mejores-barrios-para-vivir/datos.csv",
+   "rows": 5,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "zipaquira__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/zipaquira/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 5,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "zipaquira__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/zipaquira/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 13,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "zipaquira__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/zipaquira/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 13,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "zipaquira__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/zipaquira/mejores-barrios-para-invertir/datos.csv",
+   "rows": 5,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "zipaquira__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/zipaquira/barrios-para-familias/datos.csv",
+   "rows": 5,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "zipaquira__barrios-pet-friendly.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/zipaquira/barrios-pet-friendly/datos.csv",
+   "rows": 5,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "soacha__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/soacha/mejores-barrios-para-vivir/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "soacha__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/soacha/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "soacha__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/soacha/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 10,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "soacha__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/soacha/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 10,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "soacha__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/soacha/mejores-barrios-para-invertir/datos.csv",
+   "rows": 6,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "soacha__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/soacha/apartaestudios-mas-baratos/datos.csv",
+   "rows": 8,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "soacha__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/soacha/barrios-para-familias/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "villavicencio__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/villavicencio/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 7,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "villavicencio__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/villavicencio/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 7,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "mosquera__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/mosquera/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "mosquera__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/mosquera/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "el-retiro__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/el-retiro/mejores-barrios-para-vivir/datos.csv",
+   "rows": 6,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "el-retiro__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/el-retiro/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 6,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "el-retiro__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/el-retiro/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "el-retiro__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/el-retiro/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 9,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "el-retiro__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/el-retiro/mejores-barrios-para-invertir/datos.csv",
+   "rows": 6,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "el-retiro__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/el-retiro/apartaestudios-mas-baratos/datos.csv",
+   "rows": 6,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "el-retiro__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/el-retiro/barrios-para-familias/datos.csv",
+   "rows": 6,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "el-retiro__barrios-pet-friendly.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/el-retiro/barrios-pet-friendly/datos.csv",
+   "rows": 6,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "madrid__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/madrid/mejores-barrios-para-vivir/datos.csv",
+   "rows": 7,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "madrid__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/madrid/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 7,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "madrid__barrios-mas-baratos-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/madrid/barrios-mas-baratos-para-comprar/datos.csv",
+   "rows": 7,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "madrid__barrios-mas-caros-para-comprar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/madrid/barrios-mas-caros-para-comprar/datos.csv",
+   "rows": 7,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "madrid__mejores-barrios-para-invertir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/madrid/mejores-barrios-para-invertir/datos.csv",
+   "rows": 6,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "madrid__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/madrid/apartaestudios-mas-baratos/datos.csv",
+   "rows": 7,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "madrid__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/madrid/barrios-para-familias/datos.csv",
+   "rows": 7,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "madrid__barrios-pet-friendly.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/madrid/barrios-pet-friendly/datos.csv",
+   "rows": 5,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "madrid__barrios-estrato-4-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/madrid/barrios-estrato-4-mas-baratos/datos.csv",
+   "rows": 5,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "la-ceja__mejores-barrios-para-vivir.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/la-ceja/mejores-barrios-para-vivir/datos.csv",
+   "rows": 8,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "la-ceja__barrios-mas-baratos-para-arrendar.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/la-ceja/barrios-mas-baratos-para-arrendar/datos.csv",
+   "rows": 8,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "la-ceja__apartaestudios-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/la-ceja/apartaestudios-mas-baratos/datos.csv",
+   "rows": 8,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "la-ceja__barrios-para-familias.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/la-ceja/barrios-para-familias/datos.csv",
+   "rows": 8,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  },
+  {
+   "name": "la-ceja__barrios-estrato-3-mas-baratos.csv",
+   "source": "https://www.aptologia.com/rankings-barrios/la-ceja/barrios-estrato-3-mas-baratos/datos.csv",
+   "rows": 6,
+   "header": "﻿puesto,ciudad,barrio,valor,arriendo_mediano,arriendo_m2,venta_m2,rentabilidad_bruta_pct,apartaestudio_mediano,arriendo_3hab_mediano,pct_parqueadero,pct_acepta_mascotas,estrato,avisos_arriendo,avisos_venta,puntaje"
+  }
+ ],
+ "nfiles": 280,
+ "nrows": 4676
+}
